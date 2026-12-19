@@ -3,9 +3,9 @@
     "vdhelper@demilio5.local": {
       "updates": [
         {
-          "version": "0.8.0",
-          "update_link": "https://raw.githubusercontent.com/demilio5/vdhelper-updates/main/vdhelper-0.8.0.xpi",
-          "update_hash": "sha256:6dc60f001f7bea0aefcc39b78e6ce9c847e0f290a1eaa9595c7b2a87d32c87ba"
+          "version": "0.9.0",
+          "update_link": "https://raw.githubusercontent.com/demilio5/vdhelper-updates/main/vdhelper-0.9.0.xpi",
+          "update_hash": "sha256:3b70f438b027fdc01c1c8b992a6c8ab632b303458fb792c6d6e074acd18ccefc"
         }
       ]
     }
