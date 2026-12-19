@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "vdhelper@demilio5.local": {
+      "updates": [
+        {
+          "version": "0.1.1",
+          "update_link": "https://raw.githubusercontent.com/demilio5/vdhelper-updates/main/vdhelper-0.1.1.xpi",
+          "update_hash": "sha256:d27bfe6794551f4a8298df68e364b15c2c032ab2cce2b22d048ede9b79bd6635"
+        }
+      ]
+    }
+  }
+}
